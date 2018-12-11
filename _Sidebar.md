@@ -1,5 +1,7 @@
 [Home](https://github.com/jdavidrcamacho/mini-frame/wiki)
 
-[Rajpaul et al. framework](https://github.com/jdavidrcamacho/mini-frame/wiki/2.-Rajpaul-et-al.-framework)
+[1. Installation](https://github.com/jdavidrcamacho/mini-frame/wiki/1.-Installation)
 
-[Jones et al. framework](https://github.com/jdavidrcamacho/mini-frame/wiki/3.-Jones-et-al.-framework)
+[2. Rajpaul et al. framework](https://github.com/jdavidrcamacho/mini-frame/wiki/2.-Rajpaul-et-al.-framework)
+
+[3. Jones et al. framework](https://github.com/jdavidrcamacho/mini-frame/wiki/3.-Jones-et-al.-framework)
