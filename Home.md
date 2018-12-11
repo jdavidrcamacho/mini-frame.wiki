@@ -6,7 +6,7 @@ This package was made implements the Gaussian process frameworks described on [R
 
 
 _____
-### 1.1. Needed packages
+### Needed packages
 
 As usual **mini-frame** makes use of other packages to make its calculation. To have this package fully working you will need to have the following python packages previously installed
 
@@ -19,7 +19,7 @@ As usual **mini-frame** makes use of other packages to make its calculation. To 
 * [matplotlib](https://matplotlib.org/)
 
 _____
-### 1.2. Credits
+### Credits
 
 2017-2018 [João Camacho](https://github.com/jdavidrcamacho)
 
