@@ -21,7 +21,7 @@ As usual **mini-frame** makes use of other packages to make its calculation. To 
 _____
 ### Credits
 
-2017-2018 [João Camacho](https://github.com/jdavidrcamacho)
+2018 [João Camacho](https://github.com/jdavidrcamacho)
 
 CONTRIBUTORS: [João Faria](https://github.com/j-faria)
 
