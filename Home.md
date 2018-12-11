@@ -1,4 +1,0 @@
-# mini-frame
-Welcome to the **mini-frame** wiki! Here you can have an idea on how to work with this python package to analyze radial velocity measurements.
-
-This package was made implements the Gaussian process frameworks described on [Rajpaul et al. (2015)](https://academic.oup.com/mnras/article/452/3/2269/1079217) Rajpaul et al. (2015) and [Jones et al. (2017)](https://arxiv.org/abs/1711.01318). Check these articles before giving a look at **mini-frame**.
